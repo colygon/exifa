@@ -1,0 +1,12 @@
+streamlit
+pdfplumber
+python-docx
+pandas
+exifread
+requests
+pillow
+numpy
+plotly
+matplotlib
+crewai>=0.86.0
+langchain-openai>=0.3.0
